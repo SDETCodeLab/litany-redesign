@@ -38,7 +38,7 @@
   "photo": "boatyard",
   "photoConfirmed": true,
   "dataSheet": "kaombo-boat-landings.pdf",
-  "page": ""
+  "page": "kaombo-boat-landings.html"
  },
  {
   "id": "kaombo-fabrication",
@@ -206,7 +206,7 @@
   "photo": "slop",
   "photoConfirmed": true,
   "dataSheet": "rapid-slop-oil.pdf",
-  "page": ""
+  "page": "rapid-slop-oil.html"
  },
  {
   "id": "rapid-air-receivers",
@@ -267,7 +267,7 @@
   "photo": "hexane",
   "photoConfirmed": true,
   "dataSheet": "hexane-storage.pdf",
-  "page": ""
+  "page": "hexane-storage.html"
  },
  {
   "id": "kuantan-floating-suction",
@@ -287,7 +287,7 @@
   "photo": "suction",
   "photoConfirmed": true,
   "dataSheet": "kuantan-floating-suction.pdf",
-  "page": ""
+  "page": "kuantan-floating-suction.html"
  },
  {
   "id": "naphtha-floating-roofs",
@@ -328,7 +328,7 @@
   "photo": "pipeline",
   "photoConfirmed": true,
   "dataSheet": "tanjung-langsat-pipeline.pdf",
-  "page": ""
+  "page": "tanjung-langsat-pipeline.html"
  },
  {
   "id": "osbl-piping",
@@ -348,7 +348,7 @@
   "photo": "rack",
   "photoConfirmed": true,
   "dataSheet": "osbl-piping.pdf",
-  "page": ""
+  "page": "osbl-piping.html"
  },
  {
   "id": "biogas-cooling",

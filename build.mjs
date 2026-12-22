@@ -4,7 +4,7 @@ import { layout } from './src/layout.mjs';
 
 const root = new URL('./', import.meta.url);
 const files = readdirSync(new URL('src/pages/', root)).filter((f) => f.endsWith('.mjs'));
-const pages = await Promise.all(files.map(async (f) => (await import(`./src/pages/${f}`)).default));
+const pages = (await Promise.all(files.map(async (f) => (await import(`./src/pages/${f}`)).default))).flat();
 
 for (const page of pages) writeFileSync(new URL(page.file, root), layout(page));
 

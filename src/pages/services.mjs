@@ -37,7 +37,7 @@ const block = (s, i) => {
 
 const body = `
 ${pageTop('Our services', photo('plate', 'A worker in white overalls checking a curved steel tank plate', { pos: '50% 62%', eager: true }), site.tagline)}
-<div class="wrap"><nav class="tabs" aria-label="Services on this page">${services.map((s) => `<a href="#${s.id}">${esc(s.title)}</a>`).join('')}<a href="#solutions">Our solutions</a></nav></div>
+<div class="tabs-bar"><div class="wrap"><nav class="tabs" aria-label="Services on this page">${services.map((s) => `<a href="#${s.id}">${esc(s.title)}</a>`).join('')}<a href="#solutions">Our solutions</a></nav></div></div>
 ${section(`<div class="stack-services">${services.map(block).join('')}</div>`)}
 ${section(`<div class="split-4-8"><div class="stack"><h2>Our solutions</h2><p class="lead">Innovative approaches to energy challenges</p></div>
 <dl class="terms">${journey.solutions.map((s) => `<div><dt>${esc(s.title)}</dt><dd>${esc(s.text)}</dd></div>`).join('')}</dl></div>`, { tone: 'cobalt', id: 'solutions' })}

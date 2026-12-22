@@ -1,0 +1,624 @@
+[
+ {
+  "id": "kaombo-boat-landings",
+  "title": "Kaombo Norte FPSO crew boat landing structures",
+  "hero": [
+   "loadout",
+   "Boat landing frames lying in a fabrication yard",
+   "50% 55%"
+  ],
+  "facts": [
+   [
+    "Client",
+    "Saipem SA, France"
+   ],
+   [
+    "Owner",
+    "Total E&P Angola"
+   ],
+   [
+    "Awarded",
+    "January 2016"
+   ],
+   [
+    "Handed over",
+    "January 2017"
+   ]
+  ],
+  "intro": [
+   "The Kaombo fields, operated by Total Exploration and Production Angola, are located in Block 32, approximately 150 km from the coast of the Republic of Angola. Kaombo development covers 1,090 km² with water depth ranging from 1,400 to 2,000 m. Two FPSO vessels are installed, one at North and the other at South.",
+   "Litany Energy Services was awarded pursuit marketing and shop engineering, construction engineering and management of fabrication, testing and delivery of two crew boat landings for Kaombo FPSO North."
+  ],
+  "scope": [
+   [
+    "Project management",
+    "The project was managed out of Litany's office in Singapore."
+   ],
+   [
+    "Engineering",
+    "The Litany India engineering office affiliate completed detailed design, construction and installation engineering with support from Litany in Singapore."
+   ],
+   [
+    "Manpower",
+    "Peak manpower of 80 skilled workers."
+   ]
+  ],
+  "specs": [
+   [
+    "Structures",
+    "2 folded type crew boat landings"
+   ],
+   [
+    "Size of each",
+    "22 m high, 6 m wide, 12 m deep"
+   ],
+   [
+    "Weight",
+    "190 t each, 380 t in total"
+   ],
+   [
+    "Materials",
+    "API 5L X52 tubulars"
+   ],
+   [
+    "Coating",
+    "300 micron epoxy"
+   ]
+  ],
+  "table": {
+   "caption": "Weight by part, in tonnes",
+   "head": [
+    "Part",
+    "Each",
+    "Quantity",
+    "Total"
+   ],
+   "rows": [
+    [
+     "Primary structure",
+     95,
+     2,
+     190
+    ],
+    [
+     "Secondary structure",
+     16,
+     2,
+     32
+    ],
+    [
+     "Tertiary structures",
+     32,
+     2,
+     64
+    ],
+    [
+     "Transit items",
+     18,
+     2,
+     36
+    ],
+    [
+     "Lifting and upending items",
+     22,
+     2,
+     44
+    ],
+    [
+     "Spare items for transit",
+     7,
+     2,
+     14
+    ],
+    [
+     "Total",
+     190,
+     "",
+     380
+    ]
+   ]
+  },
+  "photos": [
+   [
+    "boatyard",
+    "Two red and black boat landing structures standing on a quay",
+    "50% 40%"
+   ],
+   [
+    "boatlift",
+    "A crane lifting a boat landing on the quay",
+    "50% 60%"
+   ],
+   [
+    "crane",
+    "A floating crane lifting a boat landing",
+    "50% 50%"
+   ]
+  ]
+ },
+ {
+  "id": "rapid-slop-oil",
+  "title": "Slop oil storage facilities, Petronas RAPID",
+  "hero": [
+   "slop",
+   "Two white slop oil storage tanks, 6430-T-001A and 6430-T-001B",
+   "50% 50%"
+  ],
+  "facts": [
+   [
+    "Client",
+    "TOYO/TTCL"
+   ],
+   [
+    "Owner",
+    "Petroliam Nasional Berhad (Petronas)"
+   ],
+   [
+    "Awarded",
+    "October 2017"
+   ],
+   [
+    "Handed over",
+    "January 2019"
+   ]
+  ],
+  "intro": [
+   "The Refinery and Petrochemical Integrated Development Project (RAPID) is located at Pengerang, Johor State, Malaysia. The refinery will produce gasoline and diesel, and includes a naphtha cracker complex with a capacity of 3 Mtpa of propylene, C4 and C5 olefins.",
+   "Litany Energy Services was awarded the EPC contract for the Slop Oil Storage Facility for the Steam Cracker Complex at Package P5 of the RAPID Project."
+  ],
+  "scope": [
+   [
+    "Project management",
+    "The project was managed out of Litany's office in Singapore."
+   ],
+   [
+    "Engineering",
+    "The Litany India engineering office affiliate completed detailed design, construction and installation engineering with support from Litany in Singapore and Malaysia."
+   ],
+   [
+    "Procurement",
+    "All procurement activities were executed by the Litany Singapore office supported by the Malaysian affiliate."
+   ],
+   [
+    "Construction",
+    "Construction and installation of tanks, structures and associated piping and mechanical were done by the Malaysian affiliate with provision of all resources, supported by Singapore."
+   ]
+  ],
+  "specs": [
+   [
+    "Tanks",
+    "2 slop storage tanks, 6430-T-001A/B"
+   ],
+   [
+    "External diameter",
+    "11.0 m"
+   ],
+   [
+    "Height",
+    "12.0 m"
+   ],
+   [
+    "Tank steel",
+    "516 Gr 70"
+   ],
+   [
+    "Total weight",
+    "190 t"
+   ],
+   [
+    "Total piping",
+    "2,800 dia-inch"
+   ],
+   [
+    "Internal floating roofs",
+    "ATECO, SS304"
+   ]
+  ],
+  "photos": [
+   [
+    "plate",
+    "A worker in white overalls checking a curved steel tank plate",
+    "50% 60%"
+   ],
+   [
+    "foundation",
+    "A worker on a circular tank foundation",
+    "60% 50%"
+   ],
+   [
+    "shell",
+    "Litany workers fitting a manhole in a tank shell",
+    "60% 60%"
+   ]
+  ]
+ },
+ {
+  "id": "hexane-storage",
+  "title": "Hexane and mother liquor storage, Flexi HDPE plant",
+  "hero": [
+   "hexane",
+   "Storage tanks 3215-T-411 for distilled hexane and 3215-T-412 for mother liquor",
+   "50% 40%"
+  ],
+  "facts": [
+   [
+    "Client",
+    "Tecnimont HQC Sdn Bhd"
+   ],
+   [
+    "Owner",
+    "Petroliam Nasional Berhad (Petronas)"
+   ],
+   [
+    "Awarded",
+    "September 2019"
+   ],
+   [
+    "Handed over",
+    "June 2020"
+   ]
+  ],
+  "intro": [
+   "The Refinery and Petrochemical Integrated Development Project (RAPID) is located at Pengerang, Johor State, Malaysia. The refinery will produce gasoline and diesel that will meet Euro 4 and Euro 5 fuel specifications, with associated facilities including a naphtha cracker and a petrochemical and polymer complex.",
+   "Litany Energy Services was awarded the EPC contract for the Distilled Hexane and Mother Liquor Storage Facility at Flexi HDPE Unit 3215, Package P27 of the RAPID Project."
+  ],
+  "scope": [
+   [
+    "Project management",
+    "The project was managed out of Litany's office in Singapore."
+   ],
+   [
+    "Engineering",
+    "The Litany India engineering office affiliate completed detailed design, construction and installation engineering with support from Litany in Singapore and Malaysia."
+   ],
+   [
+    "Procurement",
+    "All procurement activities were executed by the Litany Singapore office supported by the Malaysian affiliate."
+   ],
+   [
+    "Construction",
+    "Construction and installation of tanks, structures and associated piping and mechanical were done by the Malaysian affiliate with provision of all resources, supported by Singapore."
+   ]
+  ],
+  "specs": [
+   [
+    "Distilled hexane tank",
+    "3215-T-411"
+   ],
+   [
+    "Mother liquor tank",
+    "3215-T-412"
+   ],
+   [
+    "External diameter",
+    "11.8 m"
+   ],
+   [
+    "Height",
+    "15.6 m"
+   ],
+   [
+    "Tank steel",
+    "516 Gr 70 and A-285 Gr C"
+   ],
+   [
+    "Tank floor",
+    "Double bottom plates"
+   ],
+   [
+    "Weld testing",
+    "100% RT/PAUT for all tank butt welds"
+   ]
+  ],
+  "photos": [
+   [
+    "ring",
+    "Looking down into a tank shell with workers on the floor",
+    "50% 40%"
+   ],
+   [
+    "aerial",
+    "The plant under construction seen from the air, with the two storage tanks",
+    "50% 70%"
+   ],
+   [
+    "toolbox",
+    "Site crew gathered for a safety briefing",
+    "50% 50%"
+   ]
+  ]
+ },
+ {
+  "id": "kuantan-floating-suction",
+  "title": "Floating suction system, Kuantan Port",
+  "hero": [
+   "suction",
+   "Inside a storage tank, with the floating suction pipe lying across the floor",
+   "50% 50%"
+  ],
+  "facts": [
+   [
+    "Client",
+    "FPG Oleochemicals Sdn Bhd"
+   ],
+   [
+    "Owner",
+    "FGV Bulkers Sdn Bhd"
+   ],
+   [
+    "Awarded",
+    "October 2018"
+   ],
+   [
+    "Handed over",
+    "June 2019"
+   ]
+  ],
+  "intro": [
+   "The bulking installation at Kuantan, Malaysia handles oleochemicals from various companies. It is crucial to have a clean product delivered from tanks during storage. Direct suction at the bottom of a tank draws in impurities, and the product then does not meet the 99% purity requirement.",
+   "Litany Energy Services was awarded the EPC contract for a floating suction system for one of the tanks, as a pilot project for ether storage which would be applied to the next 6 tanks."
+  ],
+  "scope": [
+   [
+    "Project management",
+    "The project was managed out of Litany's office in Singapore."
+   ],
+   [
+    "Engineering",
+    "The Litany India engineering office affiliate completed detailed design, construction and installation engineering with support from Litany in Singapore and Malaysia."
+   ],
+   [
+    "Procurement",
+    "All procurement activities were executed by the Litany Singapore office, where the ATECO floating suction system was purchased."
+   ],
+   [
+    "Construction",
+    "Construction and installation of the floating suction system in the tank were done by the Malaysian affiliate with provision of all resources, supported by Singapore."
+   ]
+  ],
+  "specs": [
+   [
+    "Tank",
+    "Ether storage tank T2"
+   ],
+   [
+    "External diameter",
+    "10.8 m"
+   ],
+   [
+    "Height",
+    "15.8 m"
+   ],
+   [
+    "Floating suction system",
+    "ATECO, 10″"
+   ]
+  ],
+  "photos": [
+   [
+    "suctionarm",
+    "A worker beside the twin pipes of the floating suction system",
+    "50% 45%"
+   ],
+   [
+    "suctionfloor",
+    "Pipework and coils on the tank floor",
+    "50% 45%"
+   ],
+   [
+    "suctiontop",
+    "Looking down on the floating suction system from the top of the tank",
+    "50% 50%"
+   ]
+  ]
+ },
+ {
+  "id": "tanjung-langsat-pipeline",
+  "title": "Process oil pipeline, Tanjung Langsat Port",
+  "hero": [
+   "nightrack",
+   "Litany crew working on a pipe rack at night under floodlights",
+   "50% 55%"
+  ],
+  "facts": [
+   [
+    "Client",
+    "Orgkhim Biochemical"
+   ],
+   [
+    "Owner",
+    "Tanjung Langsat Port Sdn Bhd"
+   ],
+   [
+    "Awarded",
+    "March 2019"
+   ],
+   [
+    "Handed over",
+    "October 2019"
+   ]
+  ],
+  "intro": [
+   "The Norman Process Oil Plant is located at Tanjung Langsat Port (TLP), Johor State, Malaysia. The plant will produce aromatic VGO, an additive in the production of rubber for vehicle tires.",
+   "Litany Energy Services was awarded the EPC contract for the pipelines for the product and raw materials, as well as steam piping from the plant to the jetty at TLP, including necessary pig launchers/receivers and metering skids."
+  ],
+  "scope": [
+   [
+    "Project management",
+    "The project was managed out of Litany's office in Singapore."
+   ],
+   [
+    "Engineering",
+    "The Litany India engineering office affiliate completed detailed design, construction and installation engineering with support from Litany in Singapore and Malaysia."
+   ],
+   [
+    "Procurement",
+    "All procurement activities were executed by the Litany Singapore office supported by the Malaysian affiliate, which involved line pipes as well as insulation materials."
+   ],
+   [
+    "Construction",
+    "Fabrication and installation of the pipeline and associated structures, pig launchers/receivers and metering skid were done by Litany Energy Services Sdn Bhd."
+   ],
+   [
+    "Manpower",
+    "Peak manpower of 80 skilled workers."
+   ]
+  ],
+  "specs": [
+   [
+    "Raw material line",
+    "10″ A106B, Sch 80, 3.6 km"
+   ],
+   [
+    "Product line",
+    "6″ A106B, Sch 80, 3.6 km"
+   ],
+   [
+    "Steam heating line",
+    "2″ A106B, Sch 80, 7.4 km"
+   ],
+   [
+    "Total joints",
+    "2,400"
+   ],
+   [
+    "Pipe rack structural steel",
+    "480 t"
+   ],
+   [
+    "Hydrotesting pressure",
+    "32 to 36 bar"
+   ],
+   [
+    "Insulation",
+    "80 mm Rockwool, 120 kg/m³"
+   ]
+  ],
+  "photos": [
+   [
+    "pipeline",
+    "New pipelines running towards the jetty",
+    "50% 70%"
+   ],
+   [
+    "jettyrun",
+    "Insulated pipes running along the jetty",
+    "50% 82%"
+   ],
+   [
+    "jettyskid",
+    "Valves and pipework inside a steel frame beside the sea",
+    "50% 60%"
+   ]
+  ]
+ },
+ {
+  "id": "osbl-piping",
+  "title": "Process oil plant OSBL piping, Tanjung Langsat",
+  "hero": [
+   "rack",
+   "Pipework on a steel rack beside storage tanks",
+   "50% 50%"
+  ],
+  "facts": [
+   [
+    "Client",
+    "Orgkhim Biochemical"
+   ],
+   [
+    "Owner",
+    "Norman Process Oils (Orgkhim) Sdn Bhd"
+   ],
+   [
+    "Awarded",
+    "August 2019"
+   ],
+   [
+    "Handed over",
+    "November 2019"
+   ]
+  ],
+  "intro": [
+   "The Norman Process Oil Plant is located at Tanjung Langsat Port (TLP), Johor State, Malaysia. The plant will produce aromatic VGO, an additive in the production of rubber for vehicle tires.",
+   "Litany Energy Services was awarded the EPC contract for the OSBL piping at the plant, covering the tank farm, pumps and boiler house, including detailed design, procurement of bulks, fabrication, installation, testing and insulation."
+  ],
+  "scope": [
+   [
+    "Project management",
+    "The project was managed out of Litany's office in Singapore."
+   ],
+   [
+    "Engineering",
+    "The Litany India engineering office affiliate completed detailed design, construction and installation engineering with support from Litany in Singapore and Malaysia."
+   ],
+   [
+    "Procurement",
+    "All procurement activities were executed by the Litany Singapore office supported by the Malaysian affiliate, which involved line pipes as well as insulation materials."
+   ],
+   [
+    "Construction",
+    "Fabrication and installation of piping, pipe supports, pumps and mechanical were done by the Malaysian affiliate."
+   ],
+   [
+    "Manpower",
+    "Peak manpower of 140 skilled workers."
+   ]
+  ],
+  "specs": [
+   [
+    "Pipe materials",
+    "A106, A105, API 5L, SS304 and SS316L"
+   ],
+   [
+    "Pipe sizes",
+    "¾″ to 18″, Sch Std to Sch 120"
+   ],
+   [
+    "Structural and pipe support steel",
+    "350 t"
+   ]
+  ],
+  "table": {
+   "caption": "Piping by material, in dia-inch",
+   "head": [
+    "Material",
+    "Dia-inch"
+   ],
+   "rows": [
+    [
+     "Carbon steel",
+     "10,560"
+    ],
+    [
+     "SS304",
+     "3,480"
+    ],
+    [
+     "SS316L",
+     "9,890"
+    ],
+    [
+     "Total",
+     "23,930"
+    ]
+   ]
+  },
+  "photos": [
+   [
+    "tankfarm",
+    "Workers beside pipework and silver storage tanks",
+    "40% 60%"
+   ],
+   [
+    "pipecrew",
+    "Two Litany workers beside pumps and pipework",
+    "50% 50%"
+   ],
+   [
+    "groupt",
+    "The project team in front of a Litany site container",
+    "50% 60%"
+   ]
+  ]
+ }
+]

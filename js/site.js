@@ -25,6 +25,11 @@
     root.classList.toggle('has-menu', open);
     behindMenu.forEach((el) => { el.inert = open; });
   };
+  // The fixed header takes a solid, slimmer form once the page moves.
+  const setStuck = () => header.classList.toggle('is-stuck', scrollY > 24);
+  addEventListener('scroll', setStuck, { passive: true });
+  setStuck();
+
   megaToggle.addEventListener('click', () => setMega(mega.hidden));
   menuToggle.addEventListener('click', () => setMenu(menu.hidden));
   mega.addEventListener('click', (e) => { if (e.target.closest('a')) setMega(false); });
@@ -110,6 +115,19 @@
     });
   }));
 
+  /* Services: mark the section being read */
+  const tabs = $('.tabs');
+  if (tabs) {
+    const links = new Map($$('a', tabs).map((a) => [a.hash.slice(1), a]));
+    const spy = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
+      const a = links.get(target.id);
+      if (!isIntersecting) { a.removeAttribute('aria-current'); return; }
+      a.setAttribute('aria-current', 'true');
+      tabs.scrollTo({ left: a.offsetLeft - tabs.offsetLeft - 24, behavior: reduced ? 'auto' : 'smooth' });
+    }), { rootMargin: '-35% 0px -64%' });
+    links.forEach((a, id) => spy.observe(document.getElementById(id)));
+  }
+
   /* Tank level */
   const tank = $('.tank-level');
   if (tank) {
@@ -132,6 +150,7 @@
         card.hidden = !match;
         shown += match;
       });
+      $$('[data-project-group]').forEach((group) => { group.hidden = !$('.project:not([hidden])', group); });
       $('.filter-count').textContent = `Showing ${shown} of ${cards.length} projects`;
       $('.no-projects').hidden = shown > 0;
     };
@@ -238,9 +257,10 @@
 
   const hero = $('.hero');
   if (hero && !reduced && !location.hash) {
+    animate($('.hero-welcome', hero), frames.rise, 700, 50);
     animate($('h1', hero), frames.rise, 800, 150);
     animate($('.leader', hero), drawLine($('.leader', hero)), 1100, 450);
-    $$('.hero-columns > *', hero).forEach((el, i) => animate(el, frames.rise, 800, 750 + i * 150));
+    $$('.buttons, .carousel', hero).forEach((el, i) => animate(el, frames.rise, 800, 750 + i * 150));
 
     // Hold each item at its first frame when its edge appears, then play once enough of it is in view.
     const waiting = new Map();

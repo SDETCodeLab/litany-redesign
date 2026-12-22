@@ -13,6 +13,7 @@ A responsive, static website for Litany Energy Services. The pages run without a
 | Cryodeck and tank storage products | `cryodeck.html` |
 | Our projects | `projects.html` |
 | Project: Pengerang suspended decks | `pengerang-suspended-decks.html` |
+| Six more project pages | `kaombo-boat-landings.html`, `rapid-slop-oil.html`, `hexane-storage.html`, `kuantan-floating-suction.html`, `tanjung-langsat-pipeline.html`, `osbl-piping.html` |
 | HSE ZIP | `hse-zip.html` |
 | Contact us | `contact.html` |
 | Page not found | `404.html` |
@@ -45,7 +46,8 @@ It needs Node 20 or later and has nothing to install. The build stops if a page 
 ### Common changes
 
 - **Add a project:** add an entry to `src/content/projects.json`. The project count updates by itself.
-- **Confirm a project photo:** set `photoConfirmed` to `true` to remove its "Photo to confirm" label.
+- **Give a project its own page:** add an entry with the same `id` to `src/content/project-pages.json`, then set the project's `page` to `<id>.html`, its `photo`, and `photoConfirmed` to `true`. Projects without a page are listed under More projects.
+- **Unconfirmed photos:** a project's `photo` is only shown once `photoConfirmed` is `true`.
 - **Add a photo:** put WebP files named `name-<width>.webp` in `assets/img/`, then list the width, height and available widths in `src/content/images.json`.
 - **Add leadership profiles:** fill the `leadership` list in `src/content/about.json` with `name`, `role` and `photo`. The section then appears on About us.
 - **Receive the contact form directly:** set `formEndpoint` in `src/content/site.json` to a form service or your own endpoint that accepts a POST. A document upload field then appears on the contact page. While it is empty, submitting opens the visitor's email app with the message filled in.

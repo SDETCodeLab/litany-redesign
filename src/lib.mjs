@@ -11,6 +11,7 @@ export const safety = json('safety');
 export const about = json('about');
 export const journey = json('journey');
 export const projects = json('projects');
+export const projectPages = json('project-pages');
 const images = json('images');
 
 export const drawing = (name) => read(`./drawings/${name}.svg`);
@@ -51,6 +52,19 @@ export const pageTop = (title, media, intro = '') => `
   <div class="page-top-media">${media}<div class="shade"></div></div>
   <div class="wrap page-top-title"><h1>${esc(title)}</h1>${leader('title')}${intro ? `<p class="intro">${esc(intro)}</p>` : ''}</div>
 </section>`;
+
+/** Tiles for other projects that have their own page, starting after the given one. */
+export const relatedTiles = (id) => {
+  const at = projectPages.findIndex((p) => p.id === id) + 1;
+  return [0, 1, 2].map((i) => projectPages[(at + i) % projectPages.length]).map(({ id: other, title, hero: [key, , pos] }) =>
+    tile({ photo: key, pos, title, text: projects.find((p) => p.id === other).client, href: `${other}.html` })).join('');
+};
+
+export const enquire = (subject) =>
+  section(`<div class="split-4-8"><div class="stack"><h2>Contact us</h2><p>${esc(site.contactIntro)}</p></div>${form({ subject })}</div>`, { tone: 'blue', id: 'enquire' });
+
+export const factList = (facts) =>
+  `<dl class="facts">${facts.map(([k, v]) => `<div class="card"><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
 
 export const tag = (label) => `<span class="tag">${esc(label)}</span>`;
 

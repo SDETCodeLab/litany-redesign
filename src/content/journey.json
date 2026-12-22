@@ -1,0 +1,18 @@
+{
+ "lede": "What began as our first project has grown into a journey of transformation and success. Today, we stand as a regional partner with global expertise, driven by commitment to excellence, collaboration, and a relentless focus on exceptional project execution.",
+ "intro": "Established as Individual Consultancy Litany Energy Services in Singapore, Litany Energy Services Group has established a strong presence in the Asia-Pacific region and has forged a reputation built on its hallmark traits of providing quality services, within budget, safely and on-time delivery.",
+ "timeline": [
+  { "years": "2016–18", "title": "Foundation and major projects", "items": ["EPC Slop Oil Storage", "EPC Air Receiver", "EPC Cryodeck"], "note": "Establishing our reputation for comprehensive engineering, procurement, and construction services in the energy sector." },
+  { "years": "2019", "title": "Expanding capabilities", "items": ["EPC Hexane Storage", "EPC Jetty Piping", "EPC Metering Skid"], "note": "Diversifying our project portfolio and demonstrating expertise in complex industrial systems." },
+  { "years": "2020", "title": "Innovation and growth", "items": ["EPC Floating Suction", "EPC OSBL Piping", "Pre-commissioning Support Services including Insulation, Painting, Scaffolding", "EPC Bio-gas cooling systems"], "note": "" },
+  { "years": "2021", "title": "Service excellence", "items": ["EPC OSBL Piping", "Pre-commissioning Support Services for Insulation, Painting, Scaffolding", "EPC ADR and Seal System implementations"], "note": "" },
+  { "years": "2022", "title": "Industrial solutions", "items": ["EPC Sugar warehouse", "EPC soda ash warehouse", "EPC Sugar conveyor system", "Pre-commissioning & Commissioning Support"], "note": "Expanding into industrial storage and material handling." },
+  { "years": "2023", "title": "Advanced technologies", "items": ["EPC Ethylene Storage", "EPC Ethylene Pipeline", "EPC PR/PL NPO", "EPC Tank Seal System", "Pre-commissioning & Commissioning Support"], "note": "For advanced chemical processing facilities." },
+  { "years": "2024", "title": "Cutting-edge projects", "items": ["EPC TAC Oil Storage", "EPC N2 & O2 Cryogenic Storage", "EPC Cooling Water Piping", "Pre-commissioning & Commissioning Support"], "note": "Leading innovation in cryogenic and specialized storage systems." }
+ ],
+ "solutions": [
+  { "title": "Energy transition", "text": "Leading the way in sustainable energy solutions and clean technology implementations." },
+  { "title": "Onshore projects", "text": "Comprehensive onshore solutions with fully integrated EPFC project execution." },
+  { "title": "Offshore solutions", "text": "Excellence in offshore operations from shallow water to deep-sea projects." }
+ ]
+}

@@ -1,0 +1,475 @@
+[
+ {
+  "id": "pengerang-suspended-decks",
+  "title": "Engineering, Procurement & Construction of RGFT for Pengerang Deep Water Terminal LNG Storage Facilities Suspended Decks",
+  "client": "Dialog/OTEC",
+  "clients": [
+   "Dialog",
+   "OTEC"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank"
+  ],
+  "photo": "hangers",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": "pengerang-suspended-decks.html"
+ },
+ {
+  "id": "kaombo-boat-landings",
+  "title": "Pursuit Marketing and EPC management – Kaombo Norte FPSO Crew Boat Landing Structures",
+  "client": "Saipem SA",
+  "clients": [
+   "Saipem"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Project services"
+  ],
+  "specialities": [
+   "fpso"
+  ],
+  "photo": "boatyard",
+  "photoConfirmed": true,
+  "dataSheet": "kaombo-boat-landings.pdf",
+  "page": ""
+ },
+ {
+  "id": "kaombo-fabrication",
+  "title": "Fabrication Services for Kaombo Field Development",
+  "client": "Saipem SA",
+  "clients": [
+   "Saipem"
+  ],
+  "services": [
+   "Fabrication"
+  ],
+  "specialities": [],
+  "photo": "shop",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "kaombo-installation-aids",
+  "title": "Supply of Installation Aids for Kaombo Field Development – Norte / Sul FPSO",
+  "client": "Saipem SA",
+  "clients": [
+   "Saipem"
+  ],
+  "services": [
+   "Fabrication"
+  ],
+  "specialities": [
+   "subsea",
+   "fpso"
+  ],
+  "photo": "steel",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "fpso-anti-intrusion",
+  "title": "Supply of Anti-Intrusion System for FPSO – Norte / Sul FPSO",
+  "client": "Saipem SA",
+  "clients": [
+   "Saipem"
+  ],
+  "services": [
+   "Fabrication"
+  ],
+  "specialities": [
+   "fpso"
+  ],
+  "photo": "pair",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "kaombo-battery-handling",
+  "title": "Engineering, Procurement & Construction of Battery Handling System Living Quarters – Kaombo Field Development",
+  "client": "Total Angola",
+  "clients": [
+   "Total Angola"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "platform"
+  ],
+  "photo": "legs",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "turret-module-stacking",
+  "title": "Supply of Turret Module Stacking System – FPSO Norte",
+  "client": "Total Angola",
+  "clients": [
+   "Total Angola"
+  ],
+  "services": [
+   "Fabrication"
+  ],
+  "specialities": [
+   "fpso"
+  ],
+  "photo": "module",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "prelude-acoustic-insulation",
+  "title": "EPC and Project Management – Prelude FLNG Turret Acoustic Insulation System",
+  "client": "Best Technology",
+  "clients": [
+   "Best Technology"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction",
+   "Project services"
+  ],
+  "specialities": [
+   "fpso"
+  ],
+  "photo": "joint",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "libra-fire-protection",
+  "title": "Project Management – Libra FPSO Removal Fire Protection System",
+  "client": "Best Technology",
+  "clients": [
+   "Best Technology"
+  ],
+  "services": [
+   "Project services"
+  ],
+  "specialities": [
+   "fpso"
+  ],
+  "photo": "valves",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "gorgon-phase-ii",
+  "title": "Proposal Preparation and Strategy Development Gorgon Phase II",
+  "client": "Thai Nippon Steel",
+  "clients": [
+   "Thai Nippon Steel"
+  ],
+  "services": [
+   "Project services"
+  ],
+  "specialities": [],
+  "photo": "model",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "rapid-slop-oil",
+  "title": "Engineering, Procurement, Construction & Commissioning of Slop Oil Storage Facilities for Petronas RAPID Project",
+  "client": "TOYO/TTCL",
+  "clients": [
+   "Toyo",
+   "TTCL"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank",
+   "plant"
+  ],
+  "photo": "slop",
+  "photoConfirmed": true,
+  "dataSheet": "rapid-slop-oil.pdf",
+  "page": ""
+ },
+ {
+  "id": "rapid-air-receivers",
+  "title": "Engineering, Procurement, Construction & Commissioning of Air Receivers for Petronas RAPID Project",
+  "client": "TOYO/TTCL",
+  "clients": [
+   "Toyo",
+   "TTCL"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "plant"
+  ],
+  "photo": "build",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "rapid-steam-cracker-piping",
+  "title": "Installation of Piping systems for Steam Cracker Complex – Petronas RAPID Project",
+  "client": "TOYO/TTCL",
+  "clients": [
+   "Toyo",
+   "TTCL"
+  ],
+  "services": [
+   "Construction"
+  ],
+  "specialities": [
+   "plant"
+  ],
+  "photo": "team",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "hexane-storage",
+  "title": "Engineering, Procurement & Construction of Hexane and Mother Liquor Storage Facilities for Flexi HDPE Plant for PETROCHEM Project",
+  "client": "Tecnimont HQC",
+  "clients": [
+   "Tecnimont HQC"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank",
+   "plant"
+  ],
+  "photo": "hexane",
+  "photoConfirmed": true,
+  "dataSheet": "hexane-storage.pdf",
+  "page": ""
+ },
+ {
+  "id": "kuantan-floating-suction",
+  "title": "EPC of Floating Suction System for Methyl Ether Storage – Kuantan Port Storage facilities",
+  "client": "FPG Oleochemicals Sdn Bhd",
+  "clients": [
+   "FPG Oleochemicals"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank"
+  ],
+  "photo": "suction",
+  "photoConfirmed": true,
+  "dataSheet": "kuantan-floating-suction.pdf",
+  "page": ""
+ },
+ {
+  "id": "naphtha-floating-roofs",
+  "title": "EPC of Internal Floating Roofs for Light Naphtha Day Storage Facilities",
+  "client": "Thailand PTTGC/TTCL",
+  "clients": [
+   "PTTGC",
+   "TTCL"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank"
+  ],
+  "photo": "roof",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "tanjung-langsat-pipeline",
+  "title": "Norman Process Oil Plant Pipeline Tanjung Langsat Port",
+  "client": "Orgkhim Biochemical",
+  "clients": [
+   "Orgkhim"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "jetty"
+  ],
+  "photo": "pipeline",
+  "photoConfirmed": true,
+  "dataSheet": "tanjung-langsat-pipeline.pdf",
+  "page": ""
+ },
+ {
+  "id": "osbl-piping",
+  "title": "Norman Process Oil (Orgkhim) Plant OSBL Piping",
+  "client": "Orgkhim Biochemical",
+  "clients": [
+   "Orgkhim"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "plant"
+  ],
+  "photo": "rack",
+  "photoConfirmed": true,
+  "dataSheet": "osbl-piping.pdf",
+  "page": ""
+ },
+ {
+  "id": "biogas-cooling",
+  "title": "EPC with Provision of Condensate System including E&I system and Fiber Optics installation – Bio-gas Cooling System",
+  "client": "PUB Singapore",
+  "clients": [
+   "PUB Singapore"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [],
+  "photo": "",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "kerteh-ethylene-oxide",
+  "title": "Fabrication and Installation of Pipeline and EPC of Storage Facility for Ethylene Oxide Storage – HarumManis Project",
+  "client": "Kerteh Terminals",
+  "clients": [
+   "Kerteh Terminals"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank"
+  ],
+  "photo": "",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "qatar-floating-roofs",
+  "title": "EPC of Internal Floating Roofs and Oil Skimmer System – Qatar Energy Project",
+  "client": "Rotary Engineering Qatar",
+  "clients": [
+   "Rotary Engineering"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank"
+  ],
+  "photo": "",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "novaair-cryogenic-tanks",
+  "title": "EPC of Flat Bottom Tanks for O2 and N2 Cryogenic Storage and Underground Cooling Water System – NovaAir Merchant Plant",
+  "client": "NovaAir",
+  "clients": [
+   "NovaAir"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank",
+   "plant"
+  ],
+  "photo": "",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "pace-tac-oil",
+  "title": "EPC of TAC Oil Storage Facility – PACE Project",
+  "client": "Mutiara/Petronas Johor Malaysia",
+  "clients": [
+   "Mutiara",
+   "Petronas"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "tank"
+  ],
+  "photo": "",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ },
+ {
+  "id": "refinery-projects",
+  "title": "EPC services for multiple refineries across Thailand and Indonesia",
+  "client": "Thai Oil, Bangchak and Esso facilities",
+  "clients": [
+   "Bangchak",
+   "Esso",
+   "Thai Oil"
+  ],
+  "services": [
+   "Engineering",
+   "Fabrication",
+   "Construction"
+  ],
+  "specialities": [
+   "plant"
+  ],
+  "photo": "",
+  "photoConfirmed": false,
+  "dataSheet": "",
+  "page": ""
+ }
+]

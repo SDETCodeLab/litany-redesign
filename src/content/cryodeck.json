@@ -1,0 +1,75 @@
+{
+ "headings": [
+  "The loads supported by the CRYODECK Suspended Insulation Support Deck are:",
+  "These loads are supported by three mechanisms:",
+  "Aluminum internal floating roofs",
+  "The product range covers:"
+ ],
+ "lists": [
+  [
+   "A metal deck to support a thick layer of insulation at the very top of the internal of LNG tank",
+   "It has derived its name as it is suspended from the Roof Rafter supported from vertical hangers",
+   "Its primary function is to take load of insulation and provide necessary access of tank pumps, nozzles etc."
+  ],
+  [
+   "The components of the CRYODECK are lightweight but extremely strong",
+   "High-quality, marine grade aluminum alloys are compatible with most petroleum products",
+   "All aluminum construction is non-corrosive assuring a long service-free life",
+   "All aluminum welding performed in the shop under controlled conditions",
+   "No specific testing needs as joints warrant by design as well as workmanship",
+   "Delivery can be expedited to ensure project needs are always fulfilled where it possible",
+   "Easier to train worker and operators for any OPEX issue",
+   "Proven in Industry to be the best provider of Aluminum products for any such project needs",
+   "With Aluminum products Litany Energy Services Pte. Ltd has enough experience to install the product in the best optimal project duration"
+  ],
+  [
+   "Aluminum Geodesic Dome Roof/Flat Roof",
+   "Aluminum Internal Floating Roofs",
+   "Floating Suction system",
+   "Tank Seal Systems – Primary and Secondary",
+   "Tank Sprinkler System",
+   "Tank Drain System",
+   "Tank Pressure vacuum vents/Gauge Hatches/Emergency Vents/Rim Vents/manhole Covers with free vents/flame arrestors/Vacuum Vents",
+   "Tank Re-winder Earthing system",
+   "Tank emission control devices"
+  ]
+ ],
+ "loads": [
+  {
+   "term": "Dead Load",
+   "text": "The deck structure, panels, fasteners, accessories, etc."
+  },
+  {
+   "term": "Insulation Load",
+   "text": "uniformly distributed load"
+  },
+  {
+   "term": "Live Load",
+   "text": "uniformly distributed load on the interior of the deck and the perimeter plates."
+  },
+  {
+   "term": "Concentrated Load",
+   "text": "load representing six workmen applied to (12\") square areas at any location for installation purposes"
+  },
+  {
+   "term": "Membrane Panel Stress",
+   "text": "The relatively thin aluminium panels (or deck skins), which supports the load in nearly pure tension. Uniform loads are transmitted to the closest support clamp beam while concentrated loads are transmitted in a radial pattern across a large area of the deck."
+  },
+  {
+   "term": "Clamp Beam Bending",
+   "text": "The loads transmitted from the deck panels are carried by the clamp beams to the nearest suspension supports putting the beams into bending. Depending on the beam location, the beam may be simply supported or may have two or more “spans” Also, the concentrated load may be located near the center of any of the clamp beams so that bending stress must also be considered."
+  },
+  {
+   "term": "Suspension Support Hangers",
+   "text": "The deck is supported by aluminium angle hangers from the steel outer dome roof. The distribution of these hangers is selected to connect to the outer roof’s rafters in a repeated pattern and to provide sufficient supports to maintain the clamp beam bending stresses below their allowable stresses and maintain an acceptable factor of safety for the hangers."
+  }
+ ],
+ "paragraphs": [
+  "The Suspended CRYODECK is assembled without welding using aluminum mechanical locking fasteners (Huck Bolts).",
+  "The deck loads are supported by a stressed membrane design. The Deck can be easily and quickly assembled in the field using inexperienced workmen and without expensive erection equipment.",
+  "This design uses proven technology from both the Internal Floating Roofs. The basic deck structure consists of three sets of clamp beams, similar to those used on our floating roofs, but with larger flanges. Each of these clamp beams are designed to “nest” inside the next so that the flanges can be easily fastened together.",
+  "The design consists of radial clamp beams which are aligned directly under the radial outer roof rafters. Cross clamp beams which fit inside of the radial clamp beam flanges go across from radial clamp beam to radial clamp beam. Around the outer edge of the deck is a rim clamp beam that fits outside the flanges of the radial clamp beams. This allows the peripheral closure plates to be easily attached.",
+  "Design and manufacture of storage tankage equipment for above ground vertical storage tanks.",
+  "The world’s largest in-house manufacturing, located Kutahya, Turkey."
+ ]
+}
